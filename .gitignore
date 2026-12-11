@@ -1,0 +1,22 @@
+# Python
+**/venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node / React
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.env.local
+
+# Compiled C++ binaries
+ecu-nodes/sensor_ecu
+ecu-nodes/engine_ecu
+ecu-nodes/brake_ecu
+*.o
+*.out
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
