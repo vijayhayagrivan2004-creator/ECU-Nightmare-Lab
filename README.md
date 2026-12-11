@@ -1,3 +1,4 @@
+<img width="1350" height="694" alt="Screenshot 2026-12-11 131808" src="https://github.com/user-attachments/assets/df4e99ef-ad01-4c19-b54b-4b4b2faeaaae" />
 # ECU Nightmare Lab
 
 Virtual Automotive Fault Laboratory built with C++, SocketCAN, Python (FastAPI/WebSockets), and React.
