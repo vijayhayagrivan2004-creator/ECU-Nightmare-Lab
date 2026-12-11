@@ -1,4 +1,4 @@
-cat << 'EOF' > ~/ecu-nightmare-lab/README.md
+
 # ECU Nightmare Lab
 
 Virtual Automotive Fault Laboratory built with C++, SocketCAN, Python (FastAPI/WebSockets), and React.
